@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Компилированные файлы
+bin/
+obj/
